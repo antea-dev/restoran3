@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="hr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rastura - Predlozak web stranice za restoran</title>
+    <meta name="description" content="Odvazan predlozak prodajne web stranice za restoran, namijenjen hrvatskim kupcima.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="Rastura pocetna">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img">
+            <path d="M9 21h30v5c0 8-6 14-15 14S9 34 9 26v-5Z"></path>
+            <path d="M14 16c-2-4 2-5 0-9M24 16c-2-4 2-5 0-9M34 16c-2-4 2-5 0-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path>
+            <path d="M39 22h3a4 4 0 0 1 0 8h-3" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path>
+          </svg>
+        </span>
+        <span>Rastura</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Glavna navigacija">
+        <a href="#top" data-i18n="nav.home">Pocetna</a>
+        <a href="#about" data-i18n="nav.about">O nama</a>
+        <a href="#menu" data-i18n="nav.menu">Meni</a>
+        <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+      </nav>
+
+      <a class="button button-primary header-cta" href="#contact">
+        <span data-i18n="cta.book">Rezerviraj stol</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 5l7 7-7 7"></path></svg>
+      </a>
+
+      <div class="language-switcher" aria-label="Odabir jezika">
+        <button class="lang-button is-active" type="button" data-lang="hr" aria-pressed="true">HR</button>
+        <button class="lang-button" type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section-pad" aria-labelledby="hero-title">
+        <img class="float-food float-left" src="https://cdn.prod.website-files.com/699dd5449e2f670016f13918/69c43b457bceb52627eaa4d0_food%20-%20Edited.avif" alt="Plata sushija">
+        <img class="float-food float-right" src="https://cdn.prod.website-files.com/699dd5449e2f670016f13918/69c43b44c250e68e0177af00_image%2072.avif" alt="Zdjela krem juhe">
+
+        <div class="hero-inner">
+          <p class="eyebrow" data-i18n="hero.eyebrow">// Predlozak za restoran //</p>
+          <h1 id="hero-title">Rastura</h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">Gdje se okus susrece s elegancijom</p>
+
+          <div class="hero-actions">
+            <a class="button button-phone" href="tel:+8801234567890">
+              <span>+880-1234-567890</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.5v3a2 2 0 0 1-2.2 2 18.4 18.4 0 0 1-8-2.8 18 18 0 0 1-5.6-5.6 18.4 18.4 0 0 1-2.8-8A2 2 0 0 1 3.4 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L7.2 9.7a16 16 0 0 0 7.1 7.1l1.3-1.3a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 1.9Z"></path></svg>
+            </a>
+            <div class="rating">
+              <div class="avatars" aria-hidden="true">
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <div>
+                <strong data-i18n="rating.label">4.9/5 Ocjena</strong>
+                <div class="stars" aria-label="Ocjena pet zvjezdica">*****</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <img src="https://cdn.prod.website-files.com/699dd5449e2f670016f13918/69c428a5b6939885964a02d4_photo_2026-03-26_00-25-10.avif" alt="">
+            <img src="https://cdn.prod.website-files.com/699dd5449e2f670016f13918/69c428a502801d33e51f7001_photo_2026-03-26_00-25-09.avif" alt="">
+            <img src="https://cdn.prod.website-files.com/699dd5449e2f670016f13918/69c428a46450a20eb8f7e4b3_photo_2026-03-26_00-25-00.avif" alt="">
+            <img src="https://cdn.prod.website-files.com/699dd5449e2f670016f13918/69c428a1849d2c20b9c1d755_photo_2026-03-26_00-24-52.avif" alt="">
+            <img src="https://cdn.prod.website-files.com/699dd5449e2f670016f13918/69c428a5b6939885964a02d4_photo_2026-03-26_00-25-10.avif" alt="">
+            <img src="https://cdn.prod.website-files.com/699dd5449e2f670016f13918/69c428a502801d33e51f7001_photo_2026-03-26_00-25-09.avif" alt="">
+          </div>
+        </div>
+      </section>
+
+      <section class="menu section-pad" id="menu" aria-labelledby="menu-title">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="menu.eyebrow">// Nas meni //</p>
+          <h2 id="menu-title" data-i18n="menu.title">Otkrijte meni i uzivajte u okusu</h2>
+          <a class="button button-outline" href="#menu-list">
+            <span data-i18n="menu.cta">Pogledaj cijeli meni</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 5l7 7-7 7"></path></svg>
+          </a>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Kategorije menija">
+          <button class="tab is-active" type="button" data-tab="breakfast" role="tab" aria-selected="true" data-i18n="tabs.breakfast">Dorucak</button>
+          <button class="tab" type="button" data-tab="lunch" role="tab" aria-selected="false" data-i18n="tabs.lunch">Rucak</button>
+          <button class="tab" type="button" data-tab="dinner" role="tab" aria-selected="false" data-i18n="tabs.dinner">Vecera</button>
+        </div>
+
+        <div class="menu-layout" id="menu-list">
+          <article class="menu-feature">
+            <img src="https://cdn.prod.website-files.com/699dd5449e2f670016f13918/69a9ae5d46b1280189db5501_6ea25661ec4ac457fa558aa8cef9ed07_Frame%202147240427.avif" alt="Jelo od pecene svinjetine">
+            <div class="feature-label">
+              <span data-i18n="feature.label">Izbor chefa</span>
+              <strong data-i18n="feature.sub">Svjeze svaki dan</strong>
+            </div>
+          </article>
+
+          <div class="menu-panel is-active" data-panel="breakfast">
+            <div class="menu-panel-head"><span data-i18n="meal.breakfast">Dorucak</span><span>7:00 - 8:00</span></div>
+            <div class="menu-item"><div><h3 data-i18n="dish.b1.title">Zlatni Pancake Stack</h3><p data-i18n="dish.b1.desc">Tople palacinke s maslacem i domacim medom</p></div><strong>7,50 EUR</strong></div>
+            <div class="menu-item"><div><h3 data-i18n="dish.b2.title">Coko Drizzle Stack</h3><p data-i18n="dish.b2.desc">Mekane palacinke prelivene cokoladnim umakom</p></div><strong>9,50 EUR</strong></div>
+            <div class="menu-item"><div><h3 data-i18n="dish.b3.title">Vanilija palacinke</h3><p data-i18n="dish.b3.desc">Njezne palacinke s vanilijom i laganom kremom</p></div><strong>8,50 EUR</strong></div>
+            <div class="menu-item"><div><h3 data-i18n="dish.b4.title">Jutro s javorom</h3><p data-i18n="dish.b4.desc">Klasicne palacinke s bogatim javorovim sirupom</p></div><strong>6,80 EUR</strong></div>
+          </div>
+
+          <div class="menu-panel" data-panel="lunch">
+            <div class="menu-panel-head"><span data-i18n="meal.lunch">Rucak</span><span>12:00 - 16:00</span></div>
+            <div class="menu-item"><div><h3 data-i18n="dish.l1.title">Losos u zacinskoj korici</h3><p data-i18n="dish.l1.desc">Peceni losos sa svjezim zacinima i limunom</p></div><strong>9,50 EUR</strong></div>
+            <div class="menu-item"><div><h3 data-i18n="dish.l2.title">Grill veggie wrap</h3><p data-i18n="dish.l2.desc">Povrce s grilla zamotano u topli flatbread</p></div><strong>14,00 EUR</strong></div>
+            <div class="menu-item"><div><h3 data-i18n="dish.l3.title">Pasta s plodovima mora</h3><p data-i18n="dish.l3.desc">Linguine sa skampima i bijelim vinskim umakom</p></div><strong>22,00 EUR</strong></div>
+            <div class="menu-item"><div><h3 data-i18n="dish.l4.title">Wagyu beef burger</h3><p data-i18n="dish.l4.desc">Premium wagyu, cheddar i truffle mayo</p></div><strong>18,00 EUR</strong></div>
+          </div>
+
+          <div class="menu-panel" data-panel="dinner">
+            <div class="menu-panel-head"><span data-i18n="meal.dinner">Vecera</span><span>18:00 - 00:00</span></div>
+            <div class="menu-item"><div><h3 data-i18n="dish.d1.title">Lobster Thermidor</h3><p data-i18n="dish.d1.desc">Zapeceni jastog u kremastom umaku od senfa</p></div><strong>24,00 EUR</strong></div>
+            <div class="menu-item"><div><h3 data-i18n="dish.d2.title">Cloud-soft palacinke</h3><p data-i18n="dish.d2.desc">Lagane palacinke s finim sirupom</p></div><strong>5,00 EUR</strong></div>
+            <div class="menu-item"><div><h3 data-i18n="dish.d3.title">Grill veggie wrap</h3><p data-i18n="dish.d3.desc">Povrce s grilla zamotano u topli flatbread</p></div><strong>14,00 EUR</strong></div>
+            <div class="menu-item"><div><h3 data-i18n="dish.d4.title">Berry bliss palacinke</h3><p data-i18n="dish.d4.desc">Mekane palacinke sa svjezim bobicama i sirupom</p></div><strong>9,00 EUR</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="dishes section-pad" id="dish" aria-labelledby="dishes-title">
+        <h2 id="dishes-title" data-i18n="dishes.title">Otkrijte prepoznatljiva jela za pamcenje</h2>
+        <div class="dish-grid">
+          <article>
+            <img src="https://cdn.prod.website-files.com/699dd5449e2f670016f13918/69b43cde4066b283e7efce1b_7d111cf5669c59ec948b0c241cd43e5967d4ada0.avif" alt="Riblji tacosi">
+            <span>01</span>
+            <h3 data-i18n="dishes.one">Vatreni tacosi</h3>
+          </article>
+          <article class="wide">
+            <img src="assets/menu-generated.png" alt="Premium tanjuri i koktel">
+            <span>02</span>
+            <h3 data-i18n="dishes.two">Sezonski tasting</h3>
+          </article>
+          <article>
+            <img src="https://cdn.prod.website-files.com/699dd5449e2f670016f13918/69b43d7c184c1b17c3445966_b7815730261c5bb712b8ac22cb6f9b96924c2868.avif" alt="Priprema svjezeg lososa">
+            <span>03</span>
+            <h3 data-i18n="dishes.three">Svjeza priprema</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="about section-pad" id="about" aria-labelledby="about-title">
+        <div class="about-media">
+          <img src="https://cdn.prod.website-files.com/699dd5449e2f670016f13918/69c42aac3c33a87333e6ca22_photo_2026-03-26_00-34-00.avif" alt="Chef predstavlja svjeze povrce">
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow" data-i18n="about.eyebrow">// O nama //</p>
+          <h2 id="about-title" data-i18n="about.title">Inspirirani okusom, vodeni izvrsnoscu</h2>
+          <h3 data-i18n="about.sub">Nasa prica i cilj</h3>
+          <p data-i18n="about.copy">Nastali iz ljubavi prema dobroj hrani i toplom gostoprimstvu, stvaramo svjeze okuse i iskustva zbog kojih se gosti rado vracaju. Cilj nam je nuditi kvalitetna jela, dosljedan standard i ugodan prostor za svaki susret.</p>
+          <div class="score-card">
+            <strong data-i18n="rating.label">4.9/5 Ocjena</strong>
+            <span aria-label="Ocjena pet zvjezdica">*****</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="hours section-pad" aria-label="Radno vrijeme">
+        <h2 data-i18n="hours.title">Radno vrijeme</h2>
+        <div class="hours-list">
+          <div><span data-i18n="day.sun">Nedjelja</span><strong>13:00 - 23:00</strong></div>
+          <div><span data-i18n="day.mon">Ponedjeljak</span><strong>16:00 - 23:00</strong></div>
+          <div><span data-i18n="day.tue">Utorak</span><strong>16:00 - 23:00</strong></div>
+          <div><span data-i18n="day.wed">Srijeda</span><strong>16:00 - 23:00</strong></div>
+          <div><span data-i18n="day.thu">Cetvrtak</span><strong>16:00 - 23:00</strong></div>
+          <div><span data-i18n="day.fri">Petak</span><strong>16:00 - 23:00</strong></div>
+          <div><span data-i18n="day.sat">Subota</span><strong>16:00 - 23:00</strong></div>
+        </div>
+      </section>
+
+      <section class="drinks section-pad" id="drinks" aria-labelledby="drinks-title">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="drinks.eyebrow">// Nasa pica //</p>
+          <h2 id="drinks-title" data-i18n="drinks.title">Signature pica</h2>
+          <a class="button button-outline" href="#contact">
+            <span data-i18n="drinks.cta">Pogledaj meni</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 5l7 7-7 7"></path></svg>
+          </a>
+        </div>
+        <div class="drink-grid">
+          <article><span data-i18n="drink.one">Smoked Old Fashion</span><strong>9,00 EUR</strong></article>
+          <article><span data-i18n="drink.two">Elegantni koktel</span><strong>8,50 EUR</strong></article>
+          <article><span data-i18n="drink.three">Kucni aperitiv</span><strong>9,50 EUR</strong></article>
+          <article><span data-i18n="drink.four">Ledena kava i mineralna</span><strong>24,00 EUR</strong></article>
+          <article><span data-i18n="drink.five">Zeleni mojito</span><strong>14,00 EUR</strong></article>
+          <article><span data-i18n="drink.six">Tropski paradise</span><strong>22,00 EUR</strong></article>
+        </div>
+      </section>
+
+      <section class="testimonials section-pad" id="testimonials" aria-labelledby="testimonials-title">
+        <p class="eyebrow" data-i18n="testimonials.eyebrow">// Recenzije gostiju //</p>
+        <h2 id="testimonials-title" data-i18n="testimonials.title">Otkrijte umjetnost okusa</h2>
+        <div class="testimonial-track">
+          <article><h3>Ivana Horvat</h3><p data-i18n="review.one">"Jedna od najboljih vecera u gradu. Sve je bilo svjeze, toplo i posluzena s puno paznje."</p></article>
+          <article><h3>Marko Babic</h3><p data-i18n="review.two">"Prostor je uredan, hrana odlicna, a osoblje brzo i ljubazno. Rado se vracamo."</p></article>
+          <article><h3>Ana Kovac</h3><p data-i18n="review.three">"Moderan restoran s domacom atmosferom. Idealan za obiteljsku veceru ili poslovni rucak."</p></article>
+        </div>
+      </section>
+
+      <section class="reservation section-pad" id="contact" aria-labelledby="reservation-title">
+        <div>
+          <p class="eyebrow" data-i18n="reservation.eyebrow">// Rezervacija //</p>
+          <h2 id="reservation-title" data-i18n="reservation.title">Osigurajte stol za obrok koji se pamti</h2>
+        </div>
+        <form class="booking-form">
+          <label>
+            <span data-i18n="form.guests">Gosti</span>
+            <select name="guests">
+              <option data-i18n="form.guests.one">Jedan do pet</option>
+              <option data-i18n="form.guests.two">Pet do deset</option>
+              <option data-i18n="form.guests.three">Deset do petnaest</option>
+            </select>
+          </label>
+          <label>
+            <span data-i18n="form.date">Datum</span>
+            <input type="date" name="date">
+          </label>
+          <label>
+            <span data-i18n="form.time">Vrijeme</span>
+            <input type="time" name="time">
+          </label>
+          <label>
+            <span data-i18n="form.name">Ime</span>
+            <input type="text" name="name" placeholder="Vase ime" data-i18n-placeholder="form.name.placeholder">
+          </label>
+          <button class="button button-primary" type="submit">
+            <span data-i18n="cta.book">Rezerviraj stol</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 5l7 7-7 7"></path></svg>
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><path d="M9 21h30v5c0 8-6 14-15 14S9 34 9 26v-5Z"></path><path d="M14 16c-2-4 2-5 0-9M24 16c-2-4 2-5 0-9M34 16c-2-4 2-5 0-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path></svg>
+        </span>
+        <strong>Rastura</strong>
+      </div>
+      <nav aria-label="Navigacija u podnozju">
+        <a href="#top" data-i18n="nav.home">Pocetna</a>
+        <a href="#menu" data-i18n="nav.menu">Meni</a>
+        <a href="#about" data-i18n="nav.about">O nama</a>
+        <a href="#contact" data-i18n="nav.contact">Kontakt</a>
+        <a href="#drinks" data-i18n="nav.drinks">Pica</a>
+      </nav>
+      <div class="socials">
+        <a href="https://facebook.com">Facebook</a>
+        <a href="https://instagram.com">Instagram</a>
+        <a href="https://linkedin.com">LinkedIn</a>
+        <a href="https://tiktok.com">TikTok</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
